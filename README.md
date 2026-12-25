@@ -1,61 +1,50 @@
-![Header](./header3.png)
-<!-- Profile Picture -->
-<img align="left" height="150" src="https://user-images.githubusercontent.com/74038190/216655859-f66df97b-6767-4ab2-b6f4-a9cba3ff3591.gif"/>
+<img src="./terminal.svg" width="100%" alt="Anthony García, Computer Science Engineering student. Frontend and backend, from Temuco, Chile." />
 
-<!-- Description -->
-```diff
-#  About Me:
-#  🌎 I'm from Chile / Temuco.
-#  👨‍💻 I am a Student of Civil Engineering in Computer Science
-#  🚀 Interested in Frontend and Backend.
-@@ ✨ Don't document the problem; fix it.@@
-+  🛠️ Projects in development...
-```
----
-<table align="center">
-    <thead>
-        <tr>
-            <th colspan="2" align="center">Technology and Tools</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">
-                <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30" alt="Skills gif">
-            </td>
-            <td>
-                <img src="https://i.giphy.com/media/XAxylRMCdpbEWUAvr8/200.webp" width="52" alt="HTML5 logo" />
-                <img src="https://i.giphy.com/media/fsEaZldNC8A1PJ3mwp/200.webp" width="52" alt="CSS3 logo" />
-                <img src="https://i.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="50" alt="JavaScript logo" />
-                <img src="https://i.giphy.com/media/Sr8xDpMwVKOHUWDVRD/200.webp" width="50" alt="Boostrap logo" />
-                <img src="https://i.giphy.com/media/JqDcpPX8vWahUny0pE/200.webp" width="72" alt="PHP logo" />
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" alt="MySQL logo" />
-            </td>
-        </tr>
-        <tr>
-            <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">
-                <img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="30" alt="Tools gif">
-            </td>
-            <td>
-                <img src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png" width="50" alt="Visual Studio logo" />
-                <img src="https://img.icons8.com/fluent/48/000000/github.png" width="55" alt="Github logo" />
-            </td>
-        </tr>
-    </tbody>
-</table>
-<p align="center">
+### `$ ls ~/projects`
+
 <table>
   <tr>
-    <td align="center">
-      <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img src="https://github-readme-stats.vercel.app/api?username=A-Garcia0510&theme=dark&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" width="400"/>
-      </a>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/A-Garcia0510/Rutas-Sacas">Rutas-Sacas</a></h3>
+      <p>Plans daily delivery routes, containers and bags. Reads QR codes, prints route sheets and generates labels, all in the browser with no build step.</p>
+      <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
     </td>
-    <td align="center">
-      <a href="https://github-readme-stats.vercel.app/api/top-langs/?username=A-Garcia0510&theme=dark&show_icons=true&hide_border=true&layout=compact">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-Garcia0510&theme=dark&show_icons=true&hide_border=true&layout=compact" alt="Streak Stats" width="400"/>
-      </a>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/A-Garcia0510/Cafe-VT">Café-VT</a></h3>
+      <p>Ordering platform for a university café, with a loyalty program and an admin panel.</p>
+      <p><code>PHP</code> <code>Python</code> <code>JavaScript</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/A-Garcia0510/ElRincondelCorte">ElRincondelCorte</a></h3>
+      <p>Online bookings for hair salons and barbershops.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>MongoDB</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/A-Garcia0510/SIS-Drones">SIS-Drones</a></h3>
+      <p>Drone delivery simulator that plans routes around recharging stations.</p>
+      <p><code>Python</code> <code>Streamlit</code> <code>NetworkX</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/A-Garcia0510/Weather-RT">Weather-RT</a></h3>
+      <p>Weather by city or current location, with a 5-day forecast.</p>
+      <p><code>React</code> <code>Leaflet</code></p>
     </td>
   </tr>
 </table>
-</p>
+
+### `$ cat stack.txt`
+
+```yaml
+frontend:  [HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Bootstrap]
+backend:   [Node.js, Express, PHP, Python, FastAPI]
+databases: [MySQL, MongoDB]
+tools:     [Git, GitHub, VS Code]
+```
+
+### `$ echo $MOTTO`
+
+Don't document the problem; fix it.
